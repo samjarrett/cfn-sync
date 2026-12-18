@@ -1,4 +1,4 @@
-FROM python:3.16.0a2-alpine@sha256:ccab9cdd439368f389d4821cd5a04019269ef716ce3d540b33361e3339a38325
+FROM python:3.16.0a2-alpine@sha256:4a34538d009100dc5dc7dad043c3d7f443b7e5e5e3c0afe5d2672c7740476846
 
 ENTRYPOINT [ "/usr/local/bin/cfn-sync" ]
 
